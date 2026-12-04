@@ -7,7 +7,7 @@
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ## 📖 Overview
-This repository contains a collection of data analysis assignments demonstrating proficiency in the full data analysis lifecycle—from data cleaning and manipulation in **Excel** and **SQL**, to advanced visualization and storytelling in **Power BI** and **Tableau**.
+This repository contains a collection of data analysis assignments covering the data analysis workflow, from data cleaning and manipulation in **Excel** and **SQL**, to visualization and storytelling in **Power BI** and **Tableau**.
 
 Each folder corresponds to a specific tool and contains problem statements, datasets, and solution files.
 
@@ -19,12 +19,12 @@ Each folder corresponds to a specific tool and contains problem statements, data
 *Focus: Data Cleaning, Pivot Tables, and Advanced Formulas.*
 * **Key Tasks:** * Performed data cleaning (removing duplicates, handling null values).
     * Created Pivot Tables to summarize key metrics.
-    * Used advanced functions (`VLOOKUP`, `INDEX-MATCH`, `IF` statements) for analysis.
+    * Used functions (`VLOOKUP`, `INDEX-MATCH`, `IF` statements) for analysis.
 
 ### 2. [MySQL Assignment](./MySQL%20Assignment)
 *Focus: Database Management and Querying.*
 * **Key Tasks:**
-    * Wrote complex SQL queries to extract actionable insights.
+    * Wrote SQL queries to extract actionable insights.
     * Used `JOINS`, `GROUP BY`, and Window Functions for data aggregation.
     * Analyzed trends and performance metrics directly from the database.
 * **Files:** Contains `.sql` scripts with queries and solutions.
@@ -55,4 +55,6 @@ Each folder corresponds to a specific tool and contains problem statements, data
 ## 🚀 How to Use
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/imskipper/Data-Analyst-Assigment.git](https://github.com/imskipper/Data-Analyst-Assigment.git)
+   git clone https://github.com/imskipper/Data-Analyst-Assigment.git
+
+These are course assignments on sample datasets (Classic Models, Superstore, Netflix titles). Folder names keep their original spelling to avoid breaking links.
